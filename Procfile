@@ -1,1 +1,1 @@
-web: python downloader_rrss.py
+worker: pip install --upgrade pip && pip install -r requirements.txt && python downloader_rrss.py
